@@ -15,13 +15,10 @@ Screen 1 - barometric pressure trend line over previous 30+ hours
 <br>
 <br>
 
-Screen 2 - changes to barometric pressure over 
-last 12 hours (left number)
-last 6 hours (middle number) 
-last 3 hours (right number)
+Screen 2 - changes to barometric pressure over last 12 hours (left), 6 hours (midddle) and 3 hours (right).
 <img width="579" height="412" alt="12-6-3-hour-pressure-changes" src="https://github.com/user-attachments/assets/d362a342-27e7-46bb-8237-441dafb5dad3" />
 
-In above example, the barometer has fallen by 4 millibars over last 12 hours and fallen by 1 millibar over last 6 hours. Over the last 3 hours, the barometer is holding steady.
+In above example, the barometer has fallen by 4 millibars over last 12 hours and fallen by 1 millibar over last 6 hours. Over the last 3 hours the barometer has held steady.
 
 <br>
 <br>
