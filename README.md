@@ -5,12 +5,16 @@ This project measures and displays barometric pressure using the LED matrix on t
 project cycles between three screens displayed on the LED matrix. 
 
 Screen 1 - barometric pressure trend line over previous 30+ hours
-<img width="1079" height="869" alt="barometer-trend-line" src="https://github.com/user-attachments/assets/8364e6bd-9978-4ee5-9c62-d3ad0f5c740d" />
+<img width="579" height="469" alt="barometer-trend-line" src="https://github.com/user-attachments/assets/8364e6bd-9978-4ee5-9c62-d3ad0f5c740d" />
 
-
+<br>
+<br>
 
 Screen 2 - changes to barometric pressure over last 12 hours (left number), 6 hours (middle) and 3 hours (right).
-<img width="1079" height="762" alt="12-6-3-hour-pressure-changes" src="https://github.com/user-attachments/assets/d362a342-27e7-46bb-8237-441dafb5dad3" />
+<img width="579" height="412" alt="12-6-3-hour-pressure-changes" src="https://github.com/user-attachments/assets/d362a342-27e7-46bb-8237-441dafb5dad3" />
+
+<br>
+<br>
 
 
 Screen 3 - last reading of barometric pressure in hPa/millibars.
