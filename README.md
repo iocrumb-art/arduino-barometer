@@ -1,5 +1,8 @@
 # arduino-barometer
-hardware: arduino uno r4, bme680 sensor
+hardware:<br>
+arduino uno r4<br>
+bme680 sensor<br>
+<br>
 <br>
 
 This project measures and displays barometric pressure using the LED matrix on the arduino uno r4. This 
