@@ -6,12 +6,13 @@ bme680 sensor<br>
 <br>
 
 This project measures, collects and displays barometric pressure on the LED matrix. This 
-project coninually rotates through three screen formats to present the collected pressure data.
+project continually rotates through three screen formats to present the collected pressure data.
 
 <br>
 <br>
 
 Screen 1 - barometric pressure trend line over previous 30+ hours. 
+<br>
 <br>
 <img width="579" height="469" alt="barometer-trend-line" src="https://github.com/user-attachments/assets/8364e6bd-9978-4ee5-9c62-d3ad0f5c740d" />
 
@@ -19,6 +20,7 @@ Screen 1 - barometric pressure trend line over previous 30+ hours.
 <br>
 
 Screen 2 - changes to barometric pressure over last 12 hours (left), 6 hours (midddle) and 3 hours (right). 
+<br>
 <br>
 <img width="579" height="412" alt="12-6-3-hour-pressure-changes" src="https://github.com/user-attachments/assets/d362a342-27e7-46bb-8237-441dafb5dad3" />
 
