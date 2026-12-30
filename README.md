@@ -5,8 +5,8 @@ bme680 sensor<br>
 <br>
 <br>
 
-This project measures and displays barometric pressure and shows recent pressure changes on the LED matrix. This 
-project shows three screen formats to analyze and present the collected pressure data.
+This project measures, collects and displays barometric pressure on the LED matrix. This 
+project coninually rotates through three screen formats to present the collected pressure data.
 
 <br>
 <br>
