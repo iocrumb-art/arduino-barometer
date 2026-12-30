@@ -24,6 +24,6 @@ In above example, the barometer has fallen by 4 millibars over last 12 hours and
 <br>
 
 
-Screen 3 - last reading of barometric pressure in hPa/millibars.
+Screen 3 - display of last barometric pressure reading in hPa/millibars.
 
 <img width="579" height="504" alt="pressure-readout" src="https://github.com/user-attachments/assets/7c9022e0-4132-4853-afec-8a6099da93ff" />
