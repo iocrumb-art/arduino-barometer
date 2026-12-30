@@ -5,8 +5,8 @@ bme680 sensor<br>
 <br>
 <br>
 
-This project measures and displays barometric pressure using the LED matrix on the arduino uno r4. This 
-project cycles between three screens displayed on the LED matrix. 
+This project measures and displays barometric pressure and shows recent pressure changes on the LED matrix. This 
+project shows three screen formats to analyze and present the collected pressure data.
 
 <br>
 <br>
